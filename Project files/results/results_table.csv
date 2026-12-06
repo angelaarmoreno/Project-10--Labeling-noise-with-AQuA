@@ -1,5 +1,0 @@
-column,test rows,% malware,baseline recall,after_aqua recall,change,verdict
-APK_LightGBM,12000,50.9,0.836,0.829,-0.007,no
-MH_LightGBM,5000,9.6,0.742,0.742,0.0,no
-MH_Transformer,5000,9.6,0.817,0.836,0.019,yes
-LAMDA_Transformer,5491,0.8,0.595,0.19,-0.405,no
